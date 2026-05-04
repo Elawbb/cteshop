@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>ገበያ • ጋሪ</title>
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+                    rel="stylesheet">
+          <link rel="stylesheet" href="css/style.css">
+          <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+          <div class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+          </div>
+
+          <div class="language-toggle" id="languageToggle">
+                    <span class="amharic active">አማ</span>
+                    <span class="english">ENG</span>
+          </div>
+
+          <nav class="navbar glass-nav">
+                    <div class="nav-container">
+                              <div class="nav-logo">
+                                        <i class="fas fa-tshirt"></i>
+                                        <span class="amharic">ገበ<span>ያ</span></span>
+                                        <span class="english" style="display: none;">Gebe<span>ya</span></span>
+                              </div>
+                              <div class="nav-icons">
+                                        <a href="shop.html" class="nav-icon">
+                                                  <i class="fas fa-store"></i>
+                                                  <span class="amharic">ሱቅ</span>
+                                                  <span class="english" style="display: none;">Shop</span>
+                                        </a>
+                                        <a href="cart.html" class="nav-icon active">
+                                                  <i class="fas fa-shopping-cart"></i>
+                                                  <span class="amharic">ጋሪ</span>
+                                                  <span class="english" style="display: none;">Cart</span>
+                                                  <span class="cart-badge" id="cartBadge">0</span>
+                                        </a>
+                                        <a href="account.html" class="nav-icon">
+                                                  <i class="fas fa-user"></i>
+                                                  <span class="amharic">መለያ</span>
+                                                  <span class="english" style="display: none;">Account</span>
+                                        </a>
+                                        <a href="inbox.html" class="nav-icon">
+                                                  <i class="fas fa-bell"></i>
+                                                  <span class="amharic">መልዕክት</span>
+                                                  <span class="english" style="display: none;">Inbox</span>
+                                                  <span class="notif-badge" id="notifBadge">3</span>
+                                        </a>
+                              </div>
+                    </div>
+          </nav>
+
+          <div class="cart-container">
+                    <h1 class="page-title">
+                              <span class="amharic">የግዢ ጋሪዎ</span>
+                              <span class="english" style="display: none;">Your Shopping Cart</span>
+                    </h1>
+
+                    <div class="cart-content">
+                              <!-- Cart Items -->
+                              <div class="cart-items glass" id="cartItems">
+                                        <!-- Items will be loaded here -->
+                              </div>
+
+                              <!-- Cart Summary -->
+                              <div class="cart-summary glass">
+                                        <h2>
+                                                  <span class="amharic">ማጠቃለያ</span>
+                                                  <span class="english" style="display: none;">Summary</span>
+                                        </h2>
+
+                                        <div class="summary-row">
+                                                  <span class="amharic">ድምር</span>
+                                                  <span class="english" style="display: none;">Subtotal</span>
+                                                  <span id="subtotal">0 ብር</span>
+                                        </div>
+                                        <div class="summary-row">
+                                                  <span class="amharic">ማጓጓዣ</span>
+                                                  <span class="english" style="display: none;">Shipping</span>
+                                                  <span id="shipping">150 ብር</span>
+                                        </div>
+                                        <div class="summary-row">
+                                                  <span class="amharic">ቀረጥ (15%)</span>
+                                                  <span class="english" style="display: none;">Tax (15%)</span>
+                                                  <span id="tax">0 ብር</span>
+                                        </div>
+                                        <div class="summary-row total">
+                                                  <span class="amharic">ጠቅላላ</span>
+                                                  <span class="english" style="display: none;">Total</span>
+                                                  <span id="total">0 ብር</span>
+                                        </div>
+
+                                        <div class="promo-code">
+                                                  <input type="text" id="promoInput"
+                                                            placeholder="GEBEYA10, GEBEYA20, ETHIOPIA">
+                                                  <button class="promo-btn glass" id="applyPromo">
+                                                            <span class="amharic">ተጠቀም</span>
+                                                            <span class="english" style="display: none;">Apply</span>
+                                                  </button>
+                                        </div>
+
+                                        <button class="checkout-btn glass-btn" id="checkoutBtn">
+                                                  <span class="amharic">ግዢ ያጠናቅቁ</span>
+                                                  <span class="english" style="display: none;">Checkout</span>
+                                                  <i class="fas fa-arrow-right"></i>
+                                        </button>
+
+                                        <button class="continue-shopping" onclick="window.location.href='shop.html'">
+                                                  <i class="fas fa-arrow-left"></i>
+                                                  <span class="amharic">ወደ ሱቅ ተመለስ</span>
+                                                  <span class="english" style="display: none;">Continue Shopping</span>
+                                        </button>
+                              </div>
+                    </div>
+          </div>
+
+          <!-- Toast Notification -->
+          <div class="toast-container" id="toastContainer"></div>
+          <!-- Receipt Modal -->
+          <div class="modal" id="receiptModal">
+                    <div class="modal-content glass receipt-modal">
+                              <button class="modal-close" id="closeReceiptModal">
+                                        <i class="fas fa-times"></i>
+                              </button>
+                              <div id="receiptContent"></div>
+                    </div>
+          </div>
+
+          <!-- Receipt Print Styles -->
+          <style>
+                    @media print {
+
+                              .navbar,
+                              .theme-toggle,
+                              .language-toggle,
+                              .cart-summary,
+                              .continue-shopping,
+                              .cart-items,
+                              .modal-close,
+                              .checkout-btn,
+                              .promo-code,
+                              #receiptModal .modal-close {
+                                        display: none !important;
+                              }
+
+                              .receipt-modal {
+                                        position: relative !important;
+                                        margin: 0 !important;
+                                        padding: 0 !important;
+                                        background: white !important;
+                                        color: black !important;
+                                        box-shadow: none !important;
+                              }
+
+                              .receipt-container {
+                                        page-break-inside: avoid;
+                              }
+
+                              body {
+                                        background: white !important;
+                              }
+                    }
+          </style>
+          <button class="checkout-btn glass-btn" id="checkoutBtn">
+                    <span class="amharic">ግዢ ያጠናቅቁ</span>
+                    <span class="english" style="display: none;">Checkout</span>
+                    <i class="fas fa-arrow-right"></i>
+          </button>
+          <script src="js/cart.js"></script>
+</body>
+
+</html>

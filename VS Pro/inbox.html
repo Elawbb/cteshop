@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>ገበያ • መልዕክት</title>
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+                    rel="stylesheet">
+          <link rel="stylesheet" href="css/style.css">
+          <link rel="stylesheet" href="css/inbox.css">
+</head>
+
+<body>
+          <div class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+          </div>
+
+          <div class="language-toggle" id="languageToggle">
+                    <span class="amharic active">አማ</span>
+                    <span class="english">ENG</span>
+          </div>
+
+          <nav class="navbar glass-nav">
+                    <div class="nav-container">
+                              <div class="nav-logo">
+                                        <i class="fas fa-tshirt"></i>
+                                        <span class="amharic">ገበ<span>ያ</span></span>
+                                        <span class="english" style="display: none;">Gebe<span>ya</span></span>
+                              </div>
+                              <div class="nav-icons">
+                                        <a href="shop.html" class="nav-icon">
+                                                  <i class="fas fa-store"></i>
+                                                  <span class="amharic">ሱቅ</span>
+                                                  <span class="english" style="display: none;">Shop</span>
+                                        </a>
+                                        <a href="cart.html" class="nav-icon">
+                                                  <i class="fas fa-shopping-cart"></i>
+                                                  <span class="amharic">ጋሪ</span>
+                                                  <span class="english" style="display: none;">Cart</span>
+                                                  <span class="cart-badge" id="cartBadge">0</span>
+                                        </a>
+                                        <a href="account.html" class="nav-icon">
+                                                  <i class="fas fa-user"></i>
+                                                  <span class="amharic">መለያ</span>
+                                                  <span class="english" style="display: none;">Account</span>
+                                        </a>
+                                        <a href="inbox.html" class="nav-icon active">
+                                                  <i class="fas fa-bell"></i>
+                                                  <span class="amharic">መልዕክት</span>
+                                                  <span class="english" style="display: none;">Inbox</span>
+                                                  <span class="notif-badge" id="notifBadge">3</span>
+                                        </a>
+                              </div>
+                    </div>
+          </nav>
+
+          <div class="inbox-container">
+                    <div class="inbox-header">
+                              <h1>
+                                        <span class="amharic">ማሳወቂያዎች</span>
+                                        <span class="english" style="display: none;">Notifications</span>
+                              </h1>
+                              <div class="inbox-actions">
+                                        <button class="filter-btn glass active" data-filter="all">
+                                                  <span class="amharic">ሁሉም</span>
+                                                  <span class="english" style="display: none;">All</span>
+                                        </button>
+                                        <button class="filter-btn glass" data-filter="unread">
+                                                  <span class="amharic">ያልተነበበ</span>
+                                                  <span class="english" style="display: none;">Unread</span>
+                                        </button>
+                                        <button class="filter-btn glass" data-filter="orders">
+                                                  <span class="amharic">ትዕዛዞች</span>
+                                                  <span class="english" style="display: none;">Orders</span>
+                                        </button>
+                                        <button class="filter-btn glass" data-filter="promos">
+                                                  <span class="amharic">ማስተዋወቂያ</span>
+                                                  <span class="english" style="display: none;">Promos</span>
+                                        </button>
+                                        <button class="mark-read glass" id="markAllRead">
+                                                  <i class="fas fa-check-double"></i>
+                                                  <span class="amharic">ሁሉንም አንብብ</span>
+                                                  <span class="english" style="display: none;">Mark All Read</span>
+                                        </button>
+                              </div>
+                    </div>
+
+                    <div class="notifications-list glass" id="notificationsList"></div>
+          </div>
+
+          <!-- Toast Notification -->
+          <div class="toast-container" id="toastContainer"></div>
+
+          <script src="js/inbox.js"></script>
+</body>
+
+</html>

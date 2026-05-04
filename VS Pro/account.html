@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>ገበያ • መለያ</title>
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+                    rel="stylesheet">
+          <link rel="stylesheet" href="css/style.css">
+          <link rel="stylesheet" href="css/account.css">
+</head>
+
+<body>
+          <div class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+          </div>
+
+          <div class="language-toggle" id="languageToggle">
+                    <span class="amharic active">አማ</span>
+                    <span class="english">ENG</span>
+          </div>
+
+          <nav class="navbar glass-nav">
+                    <div class="nav-container">
+                              <div class="nav-logo">
+                                        <i class="fas fa-tshirt"></i>
+                                        <span class="amharic">ገበ<span>ያ</span></span>
+                                        <span class="english" style="display: none;">Gebe<span>ya</span></span>
+                              </div>
+                              <div class="nav-icons">
+                                        <a href="shop.html" class="nav-icon">
+                                                  <i class="fas fa-store"></i>
+                                                  <span class="amharic">ሱቅ</span>
+                                                  <span class="english" style="display: none;">Shop</span>
+                                        </a>
+                                        <a href="cart.html" class="nav-icon">
+                                                  <i class="fas fa-shopping-cart"></i>
+                                                  <span class="amharic">ጋሪ</span>
+                                                  <span class="english" style="display: none;">Cart</span>
+                                                  <span class="cart-badge" id="cartBadge">0</span>
+                                        </a>
+                                        <a href="account.html" class="nav-icon active">
+                                                  <i class="fas fa-user"></i>
+                                                  <span class="amharic">መለያ</span>
+                                                  <span class="english" style="display: none;">Account</span>
+                                        </a>
+                                        <a href="inbox.html" class="nav-icon">
+                                                  <i class="fas fa-bell"></i>
+                                                  <span class="amharic">መልዕክት</span>
+                                                  <span class="english" style="display: none;">Inbox</span>
+                                                  <span class="notif-badge" id="notifBadge">3</span>
+                                        </a>
+                              </div>
+                    </div>
+          </nav>
+
+          <div class="account-container">
+                    <div class="account-header">
+                              <h1>
+                                        <span class="amharic">መለያ ማዕከል</span>
+                                        <span class="english" style="display: none;">Account Center</span>
+                              </h1>
+                              <p>
+                                        <span class="amharic">መረጃዎን ያስተዳድሩ</span>
+                                        <span class="english" style="display: none;">Manage your information</span>
+                              </p>
+                    </div>
+
+                    <div class="account-grid">
+                              <!-- Profile Card -->
+                              <div class="account-card glass" id="profileCard">
+                                        <div class="card-header">
+                                                  <i class="fas fa-user-circle"></i>
+                                                  <h2>
+                                                            <span class="amharic">የግል መረጃ</span>
+                                                            <span class="english" style="display: none;">Profile
+                                                                      Info</span>
+                                                  </h2>
+                                        </div>
+
+                                        <div class="profile-avatar">
+                                                  <img src="assets/$$$$.jpg" alt="Profile" id="avatar">
+                                                  <button class="edit-avatar" id="editAvatar" title="Change Avatar">
+                                                            <i class="fas fa-camera"></i>
+                                                  </button>
+                                        </div>
+
+                                        <div class="form-group" data-field="name">
+                                                  <label class="amharic">ሙሉ ስም</label>
+                                                  <label class="english" style="display: none;">Full Name</label>
+                                                  <div class="input-wrapper">
+                                                            <i class="fas fa-user"></i>
+                                                            <input type="text" id="fullName" value="Elias A." disabled>
+                                                            <button class="edit-field" data-field="name">
+                                                                      <i class="fas fa-pen"></i>
+                                                            </button>
+                                                  </div>
+                                        </div>
+
+                                        <div class="form-group" data-field="email">
+                                                  <label class="amharic">ኢሜይል</label>
+                                                  <label class="english" style="display: none;">Email</label>
+                                                  <div class="input-wrapper">
+                                                            <i class="fas fa-envelope"></i>
+                                                            <input type="email" id="email" value="test@gmail.com"
+                                                                      disabled>
+                                                            <button class="edit-field" data-field="email">
+                                                                      <i class="fas fa-pen"></i>
+                                                            </button>
+                                                  </div>
+                                        </div>
+
+                                        <div class="form-group" data-field="phone">
+                                                  <label class="amharic">ስልክ ቁጥር</label>
+                                                  <label class="english" style="display: none;">Phone</label>
+                                                  <div class="input-wrapper">
+                                                            <i class="fas fa-phone"></i>
+                                                            <input type="tel" id="phone" value="+251 912 345678"
+                                                                      disabled>
+                                                            <button class="edit-field" data-field="phone">
+                                                                      <i class="fas fa-pen"></i>
+                                                            </button>
+                                                  </div>
+                                        </div>
+
+                                        <div class="form-group" data-field="city">
+                                                  <label class="amharic">ከተማ</label>
+                                                  <label class="english" style="display: none;">City</label>
+                                                  <div class="input-wrapper">
+                                                            <i class="fas fa-city"></i>
+                                                            <input type="text" id="city" value="አዲስ አበባ" disabled>
+                                                            <button class="edit-field" data-field="city">
+                                                                      <i class="fas fa-pen"></i>
+                                                            </button>
+                                                  </div>
+                                        </div>
+
+                                        <div class="button-group" id="profileButtons" style="display: none;">
+                                                  <button class="save-btn glass-btn" id="saveProfile">
+                                                            <span class="amharic">ለውጦችን አስቀምጥ</span>
+                                                            <span class="english" style="display: none;">Save
+                                                                      Changes</span>
+                                                  </button>
+                                                  <button class="cancel-btn glass" id="cancelEdit">
+                                                            <span class="amharic">ሰርዝ</span>
+                                                            <span class="english" style="display: none;">Cancel</span>
+                                                  </button>
+                                        </div>
+                              </div>
+
+                              <!-- Address Card -->
+                              <div class="account-card glass">
+                                        <div class="card-header">
+                                                  <i class="fas fa-map-marker-alt"></i>
+                                                  <h2>
+                                                            <span class="amharic">አድራሻዎች</span>
+                                                            <span class="english"
+                                                                      style="display: none;">Addresses</span>
+                                                  </h2>
+                                        </div>
+
+                                        <div class="address-list" id="addressList"></div>
+
+                                        <button class="add-address-btn glass" id="addAddress">
+                                                  <i class="fas fa-plus"></i>
+                                                  <span class="amharic">አዲስ አድራሻ ጨምር</span>
+                                                  <span class="english" style="display: none;">Add New Address</span>
+                                        </button>
+                              </div>
+
+                              <!-- Preferences Card -->
+                              <div class="account-card glass">
+                                        <div class="card-header">
+                                                  <i class="fas fa-cog"></i>
+                                                  <h2>
+                                                            <span class="amharic">ምርጫዎች</span>
+                                                            <span class="english"
+                                                                      style="display: none;">Preferences</span>
+                                                  </h2>
+                                        </div>
+
+                                        <div class="preference-item">
+                                                  <span class="amharic">ቋንቋ</span>
+                                                  <span class="english" style="display: none;">Language</span>
+                                                  <select class="pref-select" id="languageSelect">
+                                                            <option value="am">አማርኛ</option>
+                                                            <option value="en">English</option>
+                                                  </select>
+                                        </div>
+
+                                        <div class="preference-item">
+                                                  <span class="amharic">ምንዛሬ</span>
+                                                  <span class="english" style="display: none;">Currency</span>
+                                                  <select class="pref-select" id="currencySelect">
+                                                            <option value="ETB">ብር (ETB)</option>
+                                                            <option value="USD">ዶላር ($)</option>
+                                                  </select>
+                                        </div>
+
+                                        <div class="preference-item">
+                                                  <span class="amharic">የኢሜይል ማሳወቂያ</span>
+                                                  <span class="english" style="display: none;">Email
+                                                            Notifications</span>
+                                                  <label class="switch">
+                                                            <input type="checkbox" id="emailNotif" checked>
+                                                            <span class="slider"></span>
+                                                  </label>
+                                        </div>
+
+                                        <div class="preference-item">
+                                                  <span class="amharic">የኤስኤምኤስ ማሳወቂያ</span>
+                                                  <span class="english" style="display: none;">SMS Notifications</span>
+                                                  <label class="switch">
+                                                            <input type="checkbox" id="smsNotif">
+                                                            <span class="slider"></span>
+                                                  </label>
+                                        </div>
+                              </div>
+
+                              <!-- Security Card -->
+                              <div class="account-card glass">
+                                        <div class="card-header">
+                                                  <i class="fas fa-shield-alt"></i>
+                                                  <h2>
+                                                            <span class="amharic">ደህንነት</span>
+                                                            <span class="english" style="display: none;">Security</span>
+                                                  </h2>
+                                        </div>
+
+                                        <button class="security-btn glass" id="changePassword">
+                                                  <i class="fas fa-key"></i>
+                                                  <span class="amharic">የይለፍ ቃል ቀይር</span>
+                                                  <span class="english" style="display: none;">Change Password</span>
+                                        </button>
+
+                                        <button class="security-btn glass" id="twoFactor">
+                                                  <i class="fas fa-mobile-alt"></i>
+                                                  <span class="amharic">ሁለት-ደረጃ ማረጋገጫ</span>
+                                                  <span class="english" style="display: none;">2-Factor Auth</span>
+                                        </button>
+
+                                        <button class="security-btn glass danger" id="logoutBtn">
+                                                  <i class="fas fa-sign-out-alt"></i>
+                                                  <span class="amharic">ውጣ</span>
+                                                  <span class="english" style="display: none;">Logout</span>
+                                        </button>
+                              </div>
+                    </div>
+          </div>
+
+          <!-- Address Modal -->
+          <div class="modal" id="addressModal">
+                    <div class="modal-content glass">
+                              <h3>
+                                        <span class="amharic">አዲስ አድራሻ ጨምር</span>
+                                        <span class="english" style="display: none;">Add New Address</span>
+                              </h3>
+                              <input type="text" id="addressType" placeholder="ቤት / ሥራ / ሌላ">
+                              <input type="text" id="addressCity" placeholder="ከተማ">
+                              <input type="text" id="addressDetail" placeholder="ዝርዝር አድራሻ">
+                              <input type="text" id="addressPhone" placeholder="ስልክ ቁጥር">
+                              <div class="modal-actions">
+                                        <button class="save-btn glass-btn" id="saveAddress">
+                                                  <span class="amharic">አስቀምጥ</span>
+                                                  <span class="english" style="display: none;">Save</span>
+                                        </button>
+                                        <button class="cancel-btn glass" id="closeAddressModal">
+                                                  <span class="amharic">ዝጋ</span>
+                                                  <span class="english" style="display: none;">Close</span>
+                                        </button>
+                              </div>
+                    </div>
+          </div>
+
+          <!-- Password Modal -->
+          <div class="modal" id="passwordModal">
+                    <div class="modal-content glass">
+                              <h3>
+                                        <span class="amharic">የይለፍ ቃል ቀይር</span>
+                                        <span class="english" style="display: none;">Change Password</span>
+                              </h3>
+                              <input type="password" id="currentPass" placeholder="የአሁኑ የይለፍ ቃል">
+                              <input type="password" id="newPass" placeholder="አዲስ የይለፍ ቃል">
+                              <input type="password" id="confirmPass" placeholder="አዲስ የይለፍ ቃል ድገም">
+                              <div class="modal-actions">
+                                        <button class="save-btn glass-btn" id="savePassword">
+                                                  <span class="amharic">ቀይር</span>
+                                                  <span class="english" style="display: none;">Change</span>
+                                        </button>
+                                        <button class="cancel-btn glass" id="closePasswordModal">
+                                                  <span class="amharic">ዝጋ</span>
+                                                  <span class="english" style="display: none;">Close</span>
+                                        </button>
+                              </div>
+                    </div>
+          </div>
+
+          <!-- Toast Notification -->
+          <div class="toast-container" id="toastContainer"></div>
+
+          <script src="js/account.js"></script>
+</body>
+
+</html>

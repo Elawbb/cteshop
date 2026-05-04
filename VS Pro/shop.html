@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>ገበያ • ሱቅ</title>
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+                    rel="stylesheet">
+          <link rel="stylesheet" href="css/style.css">
+          <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+          <div class=" theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+          </div>
+
+          <!-- Language Toggle -->
+          <div class="language-toggle" id="languageToggle">
+                    <span class="amharic active">አማ</span>
+                    <span class="english">ENG</span>
+          </div>
+
+          <!-- Navbar -->
+          <nav class="navbar glass-nav">
+                    <div class="nav-container">
+                              <div class="nav-logo">
+                                        <i class="fas fa-tshirt"></i>
+                                        <span class="amharic">ገበ<span>ያ</span></span>
+                                        <span class="english" style="display: none;">CTE
+                                                  <span>Gebeya</span></span>
+                              </div>
+
+                              <div class="search-bar glass">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" id="searchInput" placeholder="ፈልግ... ቀሚስ, ጫማ, ነጠላ...">
+                              </div>
+
+                              <div class="nav-icons">
+                                        <a href="shop.html" class="nav-icon active" id="navShop">
+                                                  <i class="fas fa-store"></i>
+                                                  <span class="amharic">ሱቅ</span>
+                                                  <span class="english" style="display: none;">Shop</span>
+                                        </a>
+                                        <a href="cart.html" class="nav-icon" id="navCart">
+                                                  <i class="fas fa-shopping-cart"></i>
+                                                  <span class="amharic">ጋሪ</span>
+                                                  <span class="english" style="display: none;">Cart</span>
+                                                  <span class="cart-badge" id="cartBadge">0</span>
+                                        </a>
+                                        <a href="account.html" class="nav-icon" id="navAccount">
+                                                  <i class="fas fa-user"></i>
+                                                  <span class="amharic">መለያ</span>
+                                                  <span class="english" style="display: none;">Account</span>
+                                        </a>
+                                        <a href="inbox.html" class="nav-icon" id="navInbox">
+                                                  <i class="fas fa-bell"></i>
+                                                  <span class="amharic">መልዕክት</span>
+                                                  <span class="english" style="display: none;">Inbox</span>
+                                                  <span class="notif-badge" id="notifBadge">3</span>
+                                        </a>
+                              </div>
+                    </div>
+          </nav>
+
+          <!-- Hero Section -->
+          <section class="hero-section glass">
+                    <div class="hero-content">
+                              <h1 class="hero-title animate-text">
+                                        <span class="amharic">የኢትዮጵያ ባህላዊ አልባሳት</span>
+                                        <span class="english" style="display: none;">Ethiopian Traditional
+                                                  Clothing</span>
+                              </h1>
+                              <p class="hero-subtitle">
+                                        <span class="amharic">ከምርጥ ጥራት ጋር የተሰሩ የአገር ቤት ልብሶች እና ጫማዎች</span>
+                                        <span class="english" style="display: none;">Handcrafted traditional
+                                                  clothes and
+                                                  shoes with the best quality</span>
+                              </p>
+                    </div>
+          </section>
+
+          <!-- Categories -->
+          <div class="categories">
+                    <button class="category-card glass active" data-category="all">
+                              <i class="fas fa-globe-africa"></i>
+                              <span class="amharic">ሁሉም</span>
+                              <span class="english" style="display: none;">All</span>
+                    </button>
+                    <button class="category-card glass" data-category="habesha-kemis">
+                              <i class="fas fa-female"></i>
+                              <span class="amharic">ሐበሻ ቀሚስ</span>
+                              <span class="english" style="display: none;">Habesha Kemis</span>
+                    </button>
+                    <button class="category-card glass" data-category="netela">
+                              <i class="fas fa-scarf"></i>
+                              <span class="amharic">ነጠላ</span>
+                              <span class="english" style="display: none;">Netela</span>
+                    </button>
+                    <button class="category-card glass" data-category="gabi">
+                              <i class="fas fa-vest"></i>
+                              <span class="amharic">ጋቢ</span>
+                              <span class="english" style="display: none;">Gabi</span>
+                    </button>
+                    <button class="category-card glass" data-category="shoes">
+                              <i class="fas fa-shoe-prints"></i>
+                              <span class="amharic">ጫማ</span>
+                              <span class="english" style="display: none;">Shoes</span>
+                    </button>
+                    <button class="category-card glass" data-category="men">
+                              <i class="fas fa-male"></i>
+                              <span class="amharic">ወንዶች</span>
+                              <span class="english" style="display: none;">Men</span>
+                    </button>
+                    <button class="category-card glass" data-category="women">
+                              <i class="fas fa-female"></i>
+                              <span class="amharic">ሴቶች</span>
+                              <span class="english" style="display: none;">Women</span>
+                    </button>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="products-section">
+                    <h2 class="section-title">
+                              <span class="amharic">ሁሉም ምርቶች</span>
+                              <span class="english" style="display: none;">All Products</span>
+                    </h2>
+                    <div class="products-grid" id="productsGrid"></div>
+          </div>
+
+          <!-- Product Detail Modal -->
+          <div class="modal" id="productModal">
+                    <div class="modal-content glass" id="productModalContent">
+                              <button class="modal-close" id="closeProductModal"><i class="fas fa-times"></i></button>
+                              <div class="product-detail" id="productDetail"></div>
+                    </div>
+          </div>
+
+          <!-- Toast Notification -->
+          <div class="toast-container" id="toastContainer"></div>
+
+          <script src="js/shop.js"></script>
+</body>
+
+</html>
